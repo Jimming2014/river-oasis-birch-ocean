@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#7c3aed" />
+  <meta name="description" content="EduPlay - Sân chơi học tập tương tác cho học sinh THPT" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <title>EduPlay | Sân chơi học tập</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading screen -->
+  <div id="loading-screen">
+    <div class="loader">
+      <div class="loader-circle"></div>
+      <p>Đang tải EduPlay...</p>
+    </div>
+  </div>
+
+  <!-- App container -->
+  <div id="app" class="hidden">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo" onclick="showScreen('home')">
+        <span class="logo-icon">🚀</span>
+        <span class="logo-text">EduPlay</span>
+      </div>
+      <div class="header-stats">
+        <div class="stat xp" title="Điểm kinh nghiệm">
+          <span>⭐</span> <span id="xp-value">0</span>
+        </div>
+        <div class="stat streak" title="Chuỗi ngày học">
+          <span>🔥</span> <span id="streak-value">0</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main id="main-content">
+      <!-- HOME SCREEN -->
+      <section id="screen-home" class="screen active">
+        <div class="hero">
+          <h1>Chào mừng đến EduPlay!</h1>
+          <p>Sân chơi học tập vui nhộn dành cho học sinh THPT</p>
+        </div>
+
+        <div class="module-grid">
+          <div class="module-card python" onclick="showScreen('python')">
+            <div class="module-icon">🐍</div>
+            <h2>Sân chơi Python</h2>
+            <p>Viết & chạy code thật ngay trên trình duyệt</p>
+            <div class="module-badge">Tin học</div>
+          </div>
+
+          <div class="module-card english" onclick="showScreen('english')">
+            <div class="module-icon">🇬🇧</div>
+            <h2>Từ vựng tiếng Anh</h2>
+            <p>Học từ qua hình ảnh & trò chơi thú vị</p>
+            <div class="module-badge">Tiếng Anh</div>
+          </div>
+
+          <div class="module-card geo" onclick="showScreen('geo')">
+            <div class="module-icon">🗺️</div>
+            <h2>Bản đồ Địa lý</h2>
+            <p>Khám phá Việt Nam qua trò chơi vị trí</p>
+            <div class="module-badge">Địa lý</div>
+          </div>
+        </div>
+
+        <div class="achievements-preview">
+          <h3>🏆 Huy hiệu của bạn</h3>
+          <div id="badges-list" class="badges-list">
+            <div class="badge locked">🔒</div>
+            <div class="badge locked">🔒</div>
+            <div class="badge locked">🔒</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PYTHON SCREEN -->
+      <section id="screen-python" class="screen">
+        <div class="screen-header">
+          <button class="btn-back" onclick="showScreen('home')">← Về trang chủ</button>
+          <h2>🐍 Sân chơi Python</h2>
+        </div>
+
+        <div class="python-layout">
+          <div class="editor-panel">
+            <div class="editor-toolbar">
+              <select id="python-examples">
+                <option value="">-- Chọn ví dụ --</option>
+                <option value="hello">Hello World</option>
+                <option value="sum">Tính tổng 1 đến n</option>
+                <option value="list">Làm việc với list</option>
+                <option value="function">Hàm đơn giản</option>
+                <option value="dict">Dictionary</option>
+              </select>
+              <button class="btn btn-run" onclick="runPython()">▶ Chạy code</button>
+              <button class="btn btn-clear" onclick="clearPython()">🗑 Xóa</button>
+            </div>
+            <textarea id="python-code" spellcheck="false" placeholder="# Viết code Python tại đây...
+print('Xin chào EduPlay!')"></textarea>
+          </div>
+
+          <div class="output-panel">
+            <div class="output-header">
+              <span>Kết quả</span>
+              <span id="python-status" class="status"></span>
+            </div>
+            <pre id="python-output"></pre>
+          </div>
+        </div>
+
+        <div class="python-tips">
+          <h4>💡 Mẹo</h4>
+          <ul>
+            <li>Code chạy thật bằng Pyodide (Python trong trình duyệt)</li>
+            <li>Lỗi được dịch sang tiếng Việt để dễ hiểu</li>
+            <li>Thử các ví dụ có sẵn để làm quen</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ENGLISH SCREEN -->
+      <section id="screen-english" class="screen">
+        <div class="screen-header">
+          <button class="btn-back" onclick="showScreen('home')">← Về trang chủ</button>
+          <h2>🇬🇧 Từ vựng tiếng Anh</h2>
+        </div>
+
+        <div class="english-tabs">
+          <button class="tab active" data-tab="topics">Chủ đề</button>
+          <button class="tab" data-tab="match">Ghép từ</button>
+          <button class="tab" data-tab="quiz">Trắc nghiệm</button>
+        </div>
+
+        <div id="english-content">
+          <!-- Topics will be injected here -->
+        </div>
+      </section>
+
+      <!-- GEO SCREEN -->
+      <section id="screen-geo" class="screen">
+        <div class="screen-header">
+          <button class="btn-back" onclick="showScreen('home')">← Về trang chủ</button>
+          <h2>🗺️ Bản đồ Địa lý Việt Nam</h2>
+        </div>
+
+        <div class="geo-tabs">
+          <button class="tab active" data-tab="quiz">Đố vị trí</button>
+          <button class="tab" data-tab="info">Thông tin tỉnh</button>
+          <button class="tab" data-tab="challenge">Thử thách</button>
+        </div>
+
+        <div id="geo-content">
+          <!-- Content injected by JS -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast notification -->
+    <div id="toast" class="toast hidden"></div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/python.js"></script>
+  <script src="js/english.js"></script>
+  <script src="js/geo.js"></script>
+  <script>
+    // Register Service Worker for PWA
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js')
+          .then(reg => console.log('SW registered', reg.scope))
+          .catch(err => console.log('SW failed', err));
+      });
+    }
+  </script>
+</body>
+</html>

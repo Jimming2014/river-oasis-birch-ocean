@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/hoa",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 1470,
+      "bodyTextHash": "b58909ee39b5795ef041b1b9718a1d247bf263d93e088056c4da948e01ceeb66",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 1 ngày Hóa học Phòng thí nghiệm Hóa Đổi thông ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hoa-bang.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 1470,
+      "bodyTextHash": "b58909ee39b5795ef041b1b9718a1d247bf263d93e088056c4da948e01ceeb66",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 1 ngày Hóa học Phòng thí nghiệm Hóa Đổi thông ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hoa-bang-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/hoa-bang.json"
+}

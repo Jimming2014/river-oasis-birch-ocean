@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 630,
+      "bodyTextHash": "0f7faa03e8ed431cf410badccd4f9310b0548db39cb5023feb9932cf03fc80cf",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 1 ngày THCS · năm môn trên một sân Học bằng cá",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/color.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 630,
+      "bodyTextHash": "0f7faa03e8ed431cf410badccd4f9310b0548db39cb5023feb9932cf03fc80cf",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 1 ngày THCS · năm môn trên một sân Học bằng cá",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/color-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/color.json"
+}

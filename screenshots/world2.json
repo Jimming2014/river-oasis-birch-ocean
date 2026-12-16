@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/dia-ly",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 686,
+      "bodyTextHash": "650bc3f8bda05149de2a505f2accf0ce4f6d770ea1ce53cb2a4b84a26773c62d",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 1 ngày Địa lý Địa lý Việt Nam và bản đồ thế gi",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/world2.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 686,
+      "bodyTextHash": "fd60e356de10ec94e8138015a1dc3db7dd10960708df5aeb8682e83920ccef32",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 0 ngày Địa lý Địa lý Việt Nam và bản đồ thế gi",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/world2-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/world2.json"
+}

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/ly",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 350,
+      "bodyTextHash": "57e21dd3eb9b15c0db8d1849b80c744b31f6ad1c9915981351663f750f8fab02",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 1 ngày Vật lý Phòng thí nghiệm Lý Kéo thông số",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/ly-sim.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 350,
+      "bodyTextHash": "57e21dd3eb9b15c0db8d1849b80c744b31f6ad1c9915981351663f750f8fab02",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 1 ngày Vật lý Phòng thí nghiệm Lý Kéo thông số",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/ly-sim-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/ly-sim.json"
+}

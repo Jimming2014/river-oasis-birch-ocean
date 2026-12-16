@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f7f1e6;
+  --color-surface: #fffdf8;
+  --color-ink: #1c1915;
+  --color-muted: #6b645c;
+  --color-line: #eadfce;
+  --color-teal: #0f6e6b;
+  --color-teal-deep: #0a4f4d;
+  --color-clay: #d4652f;
+  --color-clay-soft: #f8e4d4;
+  --color-gold: #e2a23a;
+  --color-gold-soft: #f8ebc8;
+  --color-sky: #3c7fd4;
+  --color-sky-soft: #dceafb;
+  --color-leaf: #2f8f4e;
+  --color-leaf-soft: #dcf3e4;
+  --color-ok: #1f7a4d;
+  --color-ok-soft: #e5f4ec;
+  --color-bad: #a33b32;
+  --color-bad-soft: #f8e8e6;
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --radius-card: 1.15rem;
+}
+
+@layer base {
+  html, body, #root { min-height: 100%; }
+  body {
+    background:
+      radial-gradient(circle at 8% -10%, #f8e4d4 0, transparent 32%),
+      radial-gradient(circle at 100% 0%, #dceafb 0, transparent 28%),
+      radial-gradient(circle at 80% 100%, #dcf3e4 0, transparent 26%),
+      var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+  button:not(:disabled), [role="button"]:not(:disabled) { cursor: pointer; }
+  ::selection { background: #cfe8e6; }
+}
+
+@utility tap {
+  min-height: 2.75rem;
+}

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/toan",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 383,
+      "bodyTextHash": "2dd06babe34d9a6b13f0916c065fd25da2bf4b3e6e962707ef190be6722f6473",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 1 ngày Toán THCS Kiến thức và luyện tập Đọc ý ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/toan.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 383,
+      "bodyTextHash": "2dd06babe34d9a6b13f0916c065fd25da2bf4b3e6e962707ef190be6722f6473",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 1 ngày Toán THCS Kiến thức và luyện tập Đọc ý ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/toan-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/toan.json"
+}
