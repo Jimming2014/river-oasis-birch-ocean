@@ -60,12 +60,12 @@ function PythonPage() {
     <Shell progress={progress}>
       <main className="grid gap-4 lg:grid-cols-[220px_1fr]">
         <div className="overflow-hidden rounded-[var(--radius-card)] lg:col-span-2">
-          <div className="grid items-center bg-teal text-surface md:grid-cols-[1fr_180px]">
+          <div className="grid items-center bg-teal text-surface md:grid-cols-[1fr_280px]">
             <div className="p-4">
               <p className="text-xs font-medium text-gold-soft">Tin học</p>
               <h1 className="text-xl font-semibold">Sân chơi Python</h1>
             </div>
-            <div className="h-24">
+            <div className="h-36 md:h-44">
               <Scene kind="python" />
             </div>
           </div>

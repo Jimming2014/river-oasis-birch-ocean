@@ -29,12 +29,14 @@ export function SimArt({
 }) {
   if (lab === "vantoc") {
     const v = s / t;
-    const seconds = Math.max(0.6, 8 - v / 3);
+    const seconds = Math.max(1.4, 9 - v / 4);
     return (
       <Stage caption={`${s} m trong ${t} s`}>
-        <div className="absolute inset-x-4 bottom-4 h-2 rounded-full bg-ink/20" />
-        <div className="drive absolute bottom-6" style={{ animationDuration: `${seconds}s` }}>
-          <Car />
+        <div className="absolute inset-x-4 bottom-5 h-1.5 rounded-full bg-ink/15" />
+        <div className="sim-track absolute inset-x-3 bottom-6">
+          <div className="drive" style={{ animationDuration: `${seconds}s` }}>
+            <Car />
+          </div>
         </div>
       </Stage>
     );
@@ -61,8 +63,10 @@ export function SimArt({
     const a = force / massKg;
     return (
       <Stage caption={`F = ${force} N · m = ${massKg} kg`}>
-        <div className="drive absolute bottom-8" style={{ animationDuration: `${Math.max(0.45, 4.5 - a / 4)}s` }}>
-          <Block wide={18 + massKg} />
+        <div className="sim-track absolute inset-x-3 bottom-8">
+          <div className="drive" style={{ animationDuration: `${Math.max(1.6, 6 - a / 6)}s` }}>
+            <Block wide={18 + massKg} />
+          </div>
         </div>
         <Arrow length={30 + force} />
       </Stage>
@@ -94,7 +98,7 @@ function Stage({ caption, children }: { caption: string; children: ReactNode }) 
     <div className="relative mt-4 h-36 overflow-hidden rounded-xl bg-sky-soft ring-1 ring-line">
       {children}
       <p className="absolute bottom-1 left-3 text-xs text-ink/80">{caption}</p>
-      <style>{`@keyframes drive { from { left: 6%; } to { left: 78%; } } .drive { animation-name: drive; animation-timing-function: linear; animation-iteration-count: infinite; }`}</style>
+      <style>{`.sim-track{container-type:inline-size;height:36px} @keyframes drive { from { transform: translate3d(0,0,0); } to { transform: translate3d(calc(100cqw - 5.5rem),0,0); } } .drive { width:max-content; animation-name: drive; animation-timing-function: linear; animation-iteration-count: infinite; will-change: transform; }`}</style>
     </div>
   );
 }

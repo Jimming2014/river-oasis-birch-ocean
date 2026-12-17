@@ -111,13 +111,13 @@ function EnglishPage() {
       <main>
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div className="mb-4 overflow-hidden rounded-[var(--radius-card)]">
-          <div className="grid items-center bg-gold text-ink md:grid-cols-[1fr_180px]">
+          <div className="grid items-center bg-gold text-ink md:grid-cols-[1fr_280px]">
             <div className="p-4">
               <p className="text-xs font-medium">Tiếng Anh</p>
               <h1 className="text-xl font-semibold">Từ vựng</h1>
               <p className="text-sm">Điểm tiếng Anh: {progress.englishScore}</p>
             </div>
-            <div className="h-24">
+            <div className="h-36 md:h-44">
               <Scene kind="anh" />
             </div>
           </div>

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 778,
+      "bodyTextHash": "1e16890e5c6d418c35a0c064524936b4cfc886e7486ba04c2eb11bab9a17a397",
+      "bodyTextPrefix": "Sân Học THCS · học bằng cách làm Trang chủ Python Toán Vật lý Hó",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/ux.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 683,
+      "bodyTextHash": "8a40ee27dc467832a523fc68e4130bc50087a606989b563ac07ce8f87d17daaa",
+      "bodyTextPrefix": "Sân Học 0 XP 1 ngày THCS · học bằng cách làm Sân Học Toán, Lý, H",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/ux-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/ux.json"
+}

@@ -45,7 +45,7 @@ export function GeometryLab() {
       <div className="mt-4 rounded-xl bg-sky-soft p-3 ring-1 ring-line">
         <svg viewBox="0 0 280 160" className="h-44 w-full">
           {shape === "chu-nhat" && (
-            <rect x={40} y={30} width={w * 16} height={h * 14} fill="#f8ebc8" stroke="#6d28d9" strokeWidth="3" />
+            <rect x={40} y={30} width={w * 16} height={h * 14} className="fill-gold-soft stroke-teal" strokeWidth="3" />
           )}
           {shape === "tron" && <circle cx="140" cy="80" r={r * 12} fill="#dceafb" stroke="#0f6e6b" strokeWidth="3" />}
           {shape === "tam-giac" && triOk && <polygon points={trianglePoints(x, y, z)} fill="#f3e2d6" stroke="#d4652f" strokeWidth="3" />}

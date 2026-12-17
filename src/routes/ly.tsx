@@ -63,13 +63,13 @@ function PhysicsPage() {
     <Shell progress={progress}>
       <main>
         <div className="mb-4 overflow-hidden rounded-[var(--radius-card)]">
-          <div className="grid items-center bg-sky text-surface md:grid-cols-[1fr_180px]">
+          <div className="grid items-center bg-sky text-surface md:grid-cols-[1fr_280px]">
             <div className="p-4">
               <p className="text-xs font-medium text-gold-soft">Vật lý</p>
               <h1 className="text-xl font-semibold">Phòng thí nghiệm Lý</h1>
               <p className="mt-1 text-sm text-surface/85">Kéo thông số, hình minh họa đổi theo, rồi tự tính. Đúng {hits} lần ở phiên này.</p>
             </div>
-            <div className="h-24">
+            <div className="h-36 md:h-44">
               <Scene kind="ly" />
             </div>
           </div>

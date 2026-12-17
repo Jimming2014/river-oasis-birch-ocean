@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 652,
+      "bodyTextHash": "b4852fc5fb2270007d52faa2754340c0b44080ec89ab708036f918c725335a24",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 0 ngày THCS · học bằng cách làm Sân Học Toán, ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/art-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sân Học",
+      "hasCanvas": false,
+      "bodyTextLen": 652,
+      "bodyTextHash": "cf7131d218385e0514b1c95bc109902fb67bfbd4c11ce643752ac0b314fefaa8",
+      "bodyTextPrefix": "Sân Học THCS 0 XP 1 ngày THCS · học bằng cách làm Sân Học Toán, ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/art-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/art-home.json"
+}

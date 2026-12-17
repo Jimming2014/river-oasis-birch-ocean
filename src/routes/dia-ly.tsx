@@ -60,13 +60,13 @@ function GeoPage() {
       <main className="grid gap-5 lg:grid-cols-[1fr_280px]">
         <section>
           <div className="mb-4 overflow-hidden rounded-[var(--radius-card)] lg:col-span-2">
-            <div className="grid items-center bg-leaf text-surface md:grid-cols-[1fr_180px]">
+            <div className="grid items-center bg-leaf text-surface md:grid-cols-[1fr_280px]">
               <div className="p-4">
                 <p className="text-xs font-medium text-gold-soft">Địa lý</p>
                 <h1 className="text-xl font-semibold">Địa lý</h1>
                 <p className="text-sm text-surface/85">Việt Nam và bản đồ thế giới. Đúng {progress.geoScore} câu tỉnh.</p>
               </div>
-              <div className="h-24">
+              <div className="h-36 md:h-44">
                 <Scene kind="dia" />
               </div>
             </div>

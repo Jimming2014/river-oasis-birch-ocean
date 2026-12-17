@@ -19,7 +19,7 @@ const CARDS = [
     title: "Toán THCS",
     text: "Phần trăm, phương trình, diện tích, Pythagore và tỉ lệ thức.",
     kind: "toan",
-    chip: "bg-[#6d28d9] text-surface",
+    chip: "bg-teal-deep text-surface",
   },
   {
     to: "/ly",
@@ -79,7 +79,7 @@ function Home() {
                 Toán, Lý, Hóa, lập trình, tiếng Anh và địa lý. Điểm và chuỗi ngày lưu trên máy này.
               </p>
             </div>
-            <div className="h-40 md:h-48">
+            <div className="h-44 md:h-56">
               <Scene kind="hero" />
             </div>
           </div>
@@ -89,14 +89,15 @@ function Home() {
             <li key={card.to}>
               <Link
                 to={card.to}
-                className="grid h-full overflow-hidden rounded-[var(--radius-card)] bg-surface ring-1 ring-line transition hover:-translate-y-0.5 md:grid-cols-[148px_1fr]"
+                className="grid h-full overflow-hidden rounded-[var(--radius-card)] bg-surface ring-1 ring-line transition duration-200 ease-out hover:-translate-y-0.5 md:grid-cols-[160px_1fr]"
               >
-                <div className="h-28 md:h-full">
+                <div className="h-40 md:h-full md:min-h-36">
                   <Scene kind={card.kind} />
                 </div>
                 <span className="flex flex-col justify-center gap-1 p-4">
                   <span className={`w-fit rounded-full px-2 py-0.5 text-xs font-medium ${card.chip}`}>{card.title}</span>
                   <span className="text-sm text-muted">{card.text}</span>
+                  <span className="mt-2 text-sm font-medium text-teal">Mở môn</span>
                 </span>
               </Link>
             </li>

@@ -88,7 +88,7 @@ function AtomModel({ el }: { el: ElementInfo }) {
           const r = 36 + index * 16;
           const shown = Math.min(count, 12);
           return (
-            <g key={r} style={{ transformOrigin: "110px 110px", animation: `spin ${12 + index * 4}s linear infinite` }}>
+            <g key={r} className="atom-orbit" style={{ transformOrigin: "110px 110px", animationDuration: `${120 + index * 60}s` }}>
               <circle cx="110" cy="110" r={r} fill="none" stroke="#0f6e6b" strokeOpacity="0.35" />
               {Array.from({ length: shown }, (_, i) => {
                 const a = (i / shown) * Math.PI * 2;
@@ -117,7 +117,6 @@ function AtomModel({ el }: { el: ElementInfo }) {
           Vòng electron là mô hình trực quan cho THCS, không phải cấu hình orbital thật. Nếu một lớp có hơn 12 electron, hình chỉ vẽ 12 chấm và số đầy đủ nằm ở dòng “lớp vỏ”.
         </p>
       </div>
-      <style>{`@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }`}</style>
     </section>
   );
 }

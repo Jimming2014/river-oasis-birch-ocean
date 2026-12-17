@@ -9,6 +9,7 @@
   --color-line: #eadfce;
   --color-teal: #0f6e6b;
   --color-teal-deep: #0a4f4d;
+  --color-teal-soft: #d7efee;
   --color-clay: #d4652f;
   --color-clay-soft: #f8e4d4;
   --color-gold: #e2a23a;
@@ -38,10 +39,33 @@
     font-family: var(--font-sans);
     line-height: 1.5;
   }
+  html { scroll-behavior: smooth; }
   button:not(:disabled), [role="button"]:not(:disabled) { cursor: pointer; }
+  a, button {
+    transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+  }
+  :focus-visible { outline: 2px solid var(--color-teal); outline-offset: 2px; }
   ::selection { background: #cfe8e6; }
+}
+
+@keyframes atom-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.atom-orbit {
+  transform-box: view-box;
+  animation: atom-spin 120s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .atom-orbit { animation-duration: 180s; }
 }
 
 @utility tap {
   min-height: 2.75rem;
+  transition: transform 160ms ease;
 }
+.tap:active { transform: scale(0.98); }
